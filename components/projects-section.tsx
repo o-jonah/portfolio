@@ -11,7 +11,7 @@ const projects = [
     title: "Evently App",
     description:
       "A project to showcase a power of clerk for handling authentication in fullstack applications.",
-    image: "/Project1.png.png",
+    image: "/project1.png.png",
     tags: ["Next.js", "TypeScript", "Clerk", "Mongo DB"],
     category: "Full Stack",
     demo: "https://evently-ej8t.vercel.app/",
