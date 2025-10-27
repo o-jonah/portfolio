@@ -11,7 +11,7 @@ const projects = [
     title: "Evently App",
     description:
       "A project to showcase a power of clerk for handling authentication in fullstack applications.",
-    image: "/modern-ecommerce-website.png",
+    image: "/Project1.png.png",
     tags: ["Next.js", "TypeScript", "Clerk", "Mongo DB"],
     category: "Full Stack",
     demo: "https://evently-ej8t.vercel.app/",
@@ -19,7 +19,7 @@ const projects = [
   {
     title: "Admin Travel Dashboard",
     description: "A production ready template for building full-stack React applications using React Router",
-    image: "/task-management-dashboard.png",
+    image: "/modern-ecommerce-website.png",
     tags: ["Next.js", "Node.js", "Stripe", "Syncfusion", "Appwrite"],
     category: "Full Stack",
     demo: "https://demo.com",
@@ -28,7 +28,7 @@ const projects = [
     title: "Vision Group Analytics Dashboard",
     description:
       "A unified, AI-driven analytics platform designed to centralize data access, empower all Vision Group departments with actionable insights, and support informed decision-making across all hierarchy levels.",
-    image: "/ai-content-generator-interface.png",
+    image: "/VisionG.png.png",
     tags: ["React", "OpenAI", "Node.js", "Tailwind", "Supabase", "API"],
     category: "AI/ML",
     demo: "https://vgad-aphb.onrender.com/",
@@ -36,7 +36,7 @@ const projects = [
   {
     title: "Umacare Admin Dashboard",
     description: "Admin dashboard to monitor progress of organisation, the clients, the cregivers and payments and other admin rights.",
-    image: "/weather-dashboard-interface.png",
+    image: "/Admin.png.png",
     tags: ["React", "TypeScript", "API", "Charts", "Postgres"],
     category: "Frontend",
     demo: "https://admin-3poc.onrender.com/",
