@@ -41,7 +41,7 @@ export function AboutSection() {
           <div className="space-y-4">
             <h3 className="text-2xl font-semibold">My Journey</h3>
             <p className="text-muted-foreground leading-relaxed text-pretty">
-              I'm a full-stack developer with over 5 years of experience building web applications. My journey started
+              I'm a full-stack developer with over 1 years of experience building web applications. My journey started
               with a curiosity about how websites work, and it has evolved into a passion for creating seamless user
               experiences and robust backend systems.
             </p>
