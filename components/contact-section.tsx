@@ -173,9 +173,12 @@ export function ContactSection() {
           </div>
         </div>
 
-        <div className="mt-12 text-center">
-          <p className="text-sm text-muted-foreground">© 2025 Your Name. All rights reserved.</p>
-        </div>
+       <div className="mt-12 text-center">
+  <p className="text-sm text-muted-foreground">
+    © {new Date().getFullYear()} Jonah Odongo. All rights reserved.
+  </p>
+</div>
+
       </div>
     </section>
   )
